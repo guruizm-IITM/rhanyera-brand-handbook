@@ -15,6 +15,7 @@ The Handbook covers approved brand identity, philosophy and positioning; product
 - `customer-service/` — approved FAQs, conversation guidance and product recommendation rules.
 - `marketing/` — brand voice, Instagram guidance and promotional messaging topics; guidance is awaiting approved content.
 - `history/` — brand milestones topic; approved milestone content is awaiting documentation.
+- `Brand Policies/` — returns, refunds and exchanges; shipping and delivery.
 
 ## Maintenance principles
 
